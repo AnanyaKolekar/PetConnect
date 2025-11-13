@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gradient-to-br from-skysoft via-white to-skysoft text-secondary;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+}
+
+@layer components {
+  .btn-primary {
+    @apply rounded-full bg-skybright px-5 py-2 text-sm font-semibold text-white shadow-glow transition hover:shadow-soft;
+    background-image: none;
+  }
+
+  .btn-primary:hover {
+    background-image: linear-gradient(135deg, #87CEEB 0%, #00BFFF 100%);
+  }
+
+  .btn-secondary {
+    @apply rounded-full border border-skybright px-5 py-2 text-sm font-semibold text-skybright transition hover:bg-skybright hover:text-white hover:shadow-soft;
+  }
+
+  .card {
+    @apply rounded-3xl border border-white/70 bg-white/90 p-6 shadow-soft backdrop-blur transition hover:-translate-y-1 hover:shadow-glow;
+  }
+
+  .btn-back {
+    @apply rounded-full px-4 py-2 text-sm font-semibold transition;
+    background-color: #E0F7FF;
+    color: #0077B6;
+  }
+
+  .btn-back:hover {
+    background-color: #B3E5FC;
+  }
+
+  .tab-slider {
+    @apply relative h-10 w-full overflow-hidden rounded-full bg-white/70 p-1;
+  }
+
+  .tab-pill {
+    @apply relative z-10 flex-1 cursor-pointer rounded-full px-4 py-2 text-sm font-semibold text-slate-500 transition-colors;
+  }
+}
+
