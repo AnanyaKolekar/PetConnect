@@ -26,9 +26,11 @@ if (!fs.existsSync(uploadsDir)) {
 }
 
 // Middleware
-app.use(cors());
-app.use(express.json());
-app.use(express.urlencoded({ extended: true }));
+app.use(cors({
+  origin: "https://petconnect-react.vercel.app",
+  credentials: true,
+}));
+
 
 if (process.env.NODE_ENV !== 'production') {
   app.use(morgan('dev'));
